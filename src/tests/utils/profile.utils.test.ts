@@ -1,3 +1,4 @@
+import { describe, expect, test } from 'vitest';
 import profileMapper from '../../app/routes/profile/profile.utils';
 
 describe('ProfileUtils', () => {
