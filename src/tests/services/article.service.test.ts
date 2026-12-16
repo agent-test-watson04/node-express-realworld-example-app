@@ -1,3 +1,4 @@
+import { describe, expect, test } from 'vitest';
 import prismaMock from '../prisma-mock';
 import {
   deleteComment,
